@@ -1,4 +1,4 @@
-from app import calculate_total
+from app import calculate_total, calculate_discount
 
 
 def test_calculate_total_basic():
@@ -19,3 +19,18 @@ def test_calculate_total_decimal_values():
 
 def test_calculate_total_negative_values():
     assert calculate_total(-10, 5) == -5
+
+def test_calculate_discount_basic():
+    assert calculate_discount(200, 10) == 180
+
+
+def test_calculate_discount_twenty_five_percent():
+    assert calculate_discount(80, 25) == 60
+
+
+def test_calculate_discount_zero_percent():
+    assert calculate_discount(100, 0) == 100
+
+
+def test_calculate_discount_hundred_percent():
+    assert calculate_discount(100, 100) == 0
