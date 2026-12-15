@@ -1,5 +1,8 @@
 def calculate_total(price, quantity):
-    total = price * quantity
+    """
+    Return the sum of price and quantity.
+    """
+    total = price + quantity
     return total
 
 
