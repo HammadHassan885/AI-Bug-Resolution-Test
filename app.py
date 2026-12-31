@@ -3,7 +3,7 @@ def calculate_total(price, quantity):
     Return the product of price and quantity.
     """
     # Calculate total cost by multiplying unit price by quantity
-    total = price + quantity
+    total = price * quantity
     return total
 
 
